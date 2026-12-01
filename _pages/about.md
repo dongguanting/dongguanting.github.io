@@ -34,11 +34,11 @@ My long-term goal is to develop **automated, scalable, and safe approaches that 
 body, h1, h2, h3, h4, h5, h6, .masthead, .greedy-nav, .sidebar, .author__content, .author__urls-wrapper, .page__content {
   font-family: Georgia, "Times New Roman", "Songti SC", "STSong", SimSun, serif;
 }
-.news-scroll { max-height: 280px; overflow-y: auto; border: 1px solid #e8e8e8; border-radius: 8px; padding: 0.55rem 0.9rem 0.55rem 0.5rem; background: #fafafa; }
+.news-scroll { max-height: 270px; overflow-y: auto; border: 1px solid #e8e8e8; border-radius: 8px; padding: 0.5rem 0.9rem 0.5rem 0.5rem; background: #fafafa; }
 .news-scroll ul { margin: 0; padding-left: 1.25em; }
-.news-scroll li { margin: 0.55em 0; line-height: 1.55; }
-.news-scroll li:first-child { margin-top: 0.25em; }
-.news-scroll li:last-child { margin-bottom: 0.25em; }
+.news-scroll li { margin: 0.4em 0; line-height: 1.48; }
+.news-scroll li:first-child { margin-top: 0.2em; }
+.news-scroll li:last-child { margin-bottom: 0.2em; }
 
 /* Inline fallback & layout styles so browser/CDN cache on main.css never breaks featured cards */
 .page__content .work-list { margin: 0.25rem 0 0.5rem; }
@@ -76,33 +76,33 @@ body, h1, h2, h3, h4, h5, h6, .masthead, .greedy-nav, .sidebar, .author__content
 </style>
 <div class="news-scroll compact-section">
 <ul>
-<li><em>2026.11</em>: 🎉 Honored to receive the 2026 <a href="https://scholarship.baidu.com/scholarship/home"><strong>Baidu Scholarship</strong></a> (<strong>百度奖学金, 全国10人</strong>). Thanks to my teachers and co-authors for their support!</li>
-<li><em>2026.11</em>: 🚀 Released <a href="https://arxiv.org/abs/2611.21072"><strong>Sage S2.1</strong></a> (书生S2.1), a 320B multimodal agentic MoE model from the <strong>InternLM Team</strong>! As a core contributor, I led MCP and working agent capability optimization — ranking #1 on OfficeQA Pro (72.2), SpreadsheetBench 2 (37.1), Harvey LAB, and MLE-bench Lite (90.3). (<a href="https://internlm.github.io/Sage-S2.1-Flash/">Project</a> / <a href="https://github.com/InternLM/Sage-S2.1-Flash">GitHub</a> / <a href="https://huggingface.co/internlm/Sage-S2.1-Flash">🤗 Model</a>)</li>
-<li><em>2026.10</em>: 🚀 Released <a href="https://arxiv.org/abs/2611.03178"><strong>CoworkOS</strong></a>, a general-purpose harness for scaling agent coworkers toward real-world automation! Competitive with Codex and DeepSeek Harness across 12 benchmarks, with RSI-driven automated post-training lifting Qwen3.6-35B-A3B by +9.76. (<a href="https://coworkos-ai.github.io/">Project</a> / <a href="https://github.com/RUC-NLPIR/CoworkOS">GitHub</a> / <a href="https://coworkos-ai.github.io/showcase.html">Demo Gallery</a>)</li>
-<li><em>2026.10</em>: 🚀 Released <a href="https://arxiv.org/abs/2611.05036"><strong>ToolSpace</strong></a>, a tool-centric framework for scaling environment synthesis for long-horizon agents! Raises Qwen3.6-35B-A3B from 23.0 to 41.0 avg. (43.2 with RL) and GLM-5.2 from 44.6 to 56.6, on par with Claude Opus 5. (<a href="https://toolspace-agent.github.io/">Project</a> / <a href="https://github.com/dongguanting/ToolSpace">GitHub</a> / <a href="https://huggingface.co/collections/dongguanting/toolspace">🤗 Models</a>)</li>
-<li><em>2026.09</em>: 🚀 Released <a href="https://arxiv.org/abs/2609.15818"><strong>Atria Dawn</strong></a> (书生·星河), a fully open-source 744B general agentic model from the <strong>InternLM Team</strong>! As a core contributor, I led MCP tool use, productivity scenarios, and Agent Harness engineering — reaching SOTA on AutomationBench, SkillsBench, τ³-Bench Banking, and Workspace-Bench. (<a href="https://github.com/atria-asi/Atria-Dawn-Preview">GitHub</a> / <a href="https://huggingface.co/internlm/Atria-Dawn-Preview">🤗 Model</a>)</li>
-<li><em>2026.09</em>: 🔥 <a href="https://huggingface.co/internlm/Atria-Dawn-Preview"><strong>Atria Dawn</strong></a> ranked <strong>#1 on Hugging Face Models Trending</strong> and topped the X daily trending list with <strong>4.4M views</strong>, serving ~200B tokens per day.</li>
-<li><em>2026.09</em>: 🚀 Joined the Foundation LLM Team at <a href="https://www.shlab.org.cn/"><strong>Shanghai AI Laboratory</strong></a> as Lead for MCP (MCP Tool Use, Working Agent and Harness Engineering).</li>
-<li><em>2026.09</em>: 🎉 Honored to receive the 2026 <a href="https://mp.weixin.qq.com/s/-IREGc4AndOf5hjP98wPOQ"><strong>Ant InTech Scholarship</strong></a>!</li>
-<li><em>2026.07</em>: 📚 Released <a href="https://openreview.net/pdf?id=HyhfhlbWGh"><strong>Towards Long-Horizon Agents: A Survey</strong></a>! Check out our curated reading list on <a href="https://github.com/RUC-NLPIR/Awesome-Long-Horizon-Agents">GitHub</a>.</li>
-<li><em>2026.06</em>: 🚀 Released <a href="https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/seed2.1/Seed2_1_Model_Card.pdf"><strong>Seed2.1 Model Card</strong></a> — a next-generation agent for real-world productivity! Honored to be a core contributor. (<a href="https://seed.bytedance.com/en/seed2_1">Homepage</a>)</li>
-<li><em>2026.06</em>: 🏆 Selected as <a href="https://hub.baai.ac.cn/view/55541"><strong>智源 青源InnoVibe 2026 最受瞩目学术新星</strong></a> at BAAI Conference 2026!</li>
-<li><em>2026.06</em>: 🎉 Honored to receive the <a href="https://mp.weixin.qq.com/s/hdKxh8iF48H-d_FS3uqQkw"><strong>“瓴航”院长奖学金</strong></a>!</li>
-<li><em>2026.04</em>: 🚀 Released <a href="https://arxiv.org/pdf/2604.18292"><strong>Agent-World</strong></a>, scaling real-world environment synthesis for evolving general agent intelligence! Check out our <a href="https://agent-tars-world.github.io/-/">demo</a>!</li>
-<li><em>2026.03</em>: 🎉 <a href="https://arxiv.org/abs/2505.16410">Tool-Star</a>, <a href="https://arxiv.org/pdf/2507.19849">ARPO</a>, and <a href="https://arxiv.org/abs/2510.14545">AEPO</a> accepted at <strong>SIGIR 2026</strong>, <strong>ICLR 2026</strong>, and <strong>WWW 2026</strong>! Welcome to follow our Agent RL family.</li>
-<li><em>2026.02</em>: 🎉 Honored to receive the 2026 <a href="https://join.qq.com/scholarship.html"><strong>Tencent Project Up Scholarship</strong></a> (<strong>首届腾讯青云奖学金, 全国15人</strong>). Thanks to my teachers and co-authors for their support!</li>
-<li><em>2026.02</em>: 🚀 We released <a href="https://arxiv.org/abs/2607.00248">Seed2.0</a>. As a core contributor, I am responsible for the core MCP tool-use agent capability. (MCPMark 54.7, BFCL-V4 73.4, VitaBench 47).</li>
-<li><em>2026.02</em>: 🚀 Released <a href="https://arxiv.org/pdf/2602.22897">OmniGAIA</a>, building native omni-modal AI agents!</li>
-<li><em>2025.12</em>: 🚀 Released <a href="https://arxiv.org/abs/2603.20633">Seed1.8</a>, towards generalized real-world agency! Honored to be a core contributor.</li>
-<li><em>2025.10</em>: 🚀 Released <a href="https://arxiv.org/abs/2510.14545"><strong>AEPO</strong></a>, our entropy-balanced policy optimization method for multi-turn LLM agents.</li>
-<li><em>2025.09</em>: 🌐 <a href="https://arxiv.org/abs/2504.21776">WebThinker</a> accepted by <strong>NeurIPS 2025</strong>! A powerful open-source deep research agent. Check out our <a href="https://github.com/RUC-NLPIR/WebThinker">demo</a>!</li>
-<li><em>2025.08</em>: <a href="https://arxiv.org/pdf/2507.19849">ARPO</a> featured as <a href="https://huggingface.co/papers/2507.19849">🤗 HF Weekly Paper #1</a>! An agentic RL algorithm for multi-turn LLM agents.</li>
-<li><em>2025.08</em>: 🔍 <a href="https://arxiv.org/abs/2501.05366">Search-o1</a> accepted by <strong>EMNLP 2025</strong> as <strong>Oral Presentation</strong>!</li>
-<li><em>2025.05</em>: <strong>Four papers</strong> accepted by <strong>ACL 2025</strong>!</li>
-<li><em>2025.05</em>: Released <a href="https://arxiv.org/abs/2505.16410">Tool-Star</a>, an LLM-brained multi-tool reasoner via RL! Check out our <a href="https://github.com/dongguanting/Tool-Star">project</a>.</li>
-<li><em>2025.02</em>: ⚡ <a href="https://github.com/RUC-NLPIR/FlashRAG">FlashRAG</a> now supports multimodal retrievers and generators!</li>
-<li><em>2025.01</em>: <a href="https://arxiv.org/pdf/2406.18676">DPA-RAG</a> accepted by <strong>WWW 2025</strong> — aligning diverse preferences in RAG systems.</li>
-<li><em>2025.01</em>: <strong>Two papers</strong> accepted by <strong>ICLR 2025</strong>! <a href="https://arxiv.org/pdf/2406.13542">AutoIF</a> is the secret behind <img src="/images/qwen_logo.webp" style="width: 1em;" alt="Qwen" /> Qwen's instruction-following alignment.</li>
+<li><em>2026.11</em>: 🎉 Received the 2026 <a href="https://scholarship.baidu.com/scholarship/home"><strong>Baidu Scholarship</strong></a> (<strong>百度奖学金, 全国10人</strong>).</li>
+<li><em>2026.11</em>: 🚀 Released <a href="https://arxiv.org/abs/2611.21072"><strong>Sage S2.1</strong></a> (书生S2.1), InternLM's 320B multimodal agentic model (<strong>core contributor</strong>, leading MCP &amp; working agents).</li>
+<li><em>2026.10</em>: 🚀 Released <a href="https://arxiv.org/abs/2611.03178"><strong>CoworkOS</strong></a>, a general-purpose harness for scaling real-world agent coworkers (<a href="https://coworkos-ai.github.io/">Project</a> / <a href="https://github.com/RUC-NLPIR/CoworkOS">GitHub</a>).</li>
+<li><em>2026.10</em>: 🚀 Released <a href="https://arxiv.org/abs/2611.05036"><strong>ToolSpace</strong></a>, scaling tool-centric environment synthesis for long-horizon agents (<a href="https://toolspace-agent.github.io/">Project</a> / <a href="https://github.com/dongguanting/ToolSpace">GitHub</a>).</li>
+<li><em>2026.09</em>: 🚀 Released <a href="https://arxiv.org/abs/2609.15818"><strong>Atria Dawn</strong></a> (书生·星河), InternLM's open-source 744B general agentic model (<strong>core contributor</strong>, leading MCP &amp; harness).</li>
+<li><em>2026.09</em>: 🔥 <a href="https://huggingface.co/internlm/Atria-Dawn-Preview"><strong>Atria Dawn</strong></a> ranked <strong>#1 on Hugging Face Trending</strong> and topped X daily trending (<strong>4.4M views</strong>).</li>
+<li><em>2026.09</em>: 🚀 Joined the Foundation LLM Team at <a href="https://www.shlab.org.cn/"><strong>Shanghai AI Laboratory</strong></a> as Lead for MCP.</li>
+<li><em>2026.09</em>: 🎉 Received the 2026 <a href="https://mp.weixin.qq.com/s/-IREGc4AndOf5hjP98wPOQ"><strong>Ant InTech Scholarship</strong></a> (<strong>蚂蚁InTech奖学金, 全球华人10人</strong>).</li>
+<li><em>2026.07</em>: 📚 Released <a href="https://openreview.net/pdf?id=HyhfhlbWGh"><strong>Towards Long-Horizon Agents: A Survey</strong></a> (<a href="https://github.com/RUC-NLPIR/Awesome-Long-Horizon-Agents">GitHub</a>).</li>
+<li><em>2026.06</em>: 🚀 Released <a href="https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/seed2.1/Seed2_1_Model_Card.pdf"><strong>Seed2.1 Model Card</strong></a> for real-world agentic productivity (<strong>core contributor</strong>, <a href="https://seed.bytedance.com/en/seed2_1">Homepage</a>).</li>
+<li><em>2026.06</em>: 🏆 Selected as <a href="https://hub.baai.ac.cn/view/55541"><strong>智源 青源InnoVibe 2026 最受瞩目学术新星</strong></a> at BAAI Conference 2026.</li>
+<li><em>2026.06</em>: 🎉 Received the <a href="https://mp.weixin.qq.com/s/hdKxh8iF48H-d_FS3uqQkw"><strong>“瓴航”院长奖学金</strong></a>.</li>
+<li><em>2026.04</em>: 🚀 Released <a href="https://arxiv.org/pdf/2604.18292"><strong>Agent-World</strong></a>, scaling real-world environment synthesis for general agents (<a href="https://agent-tars-world.github.io/-/">Demo</a>).</li>
+<li><em>2026.03</em>: 🎉 <a href="https://arxiv.org/abs/2505.16410"><strong>Tool-Star</strong></a>, <a href="https://arxiv.org/pdf/2507.19849"><strong>ARPO</strong></a>, and <a href="https://arxiv.org/abs/2510.14545"><strong>AEPO</strong></a> accepted to <strong>SIGIR 2026</strong>, <strong>ICLR 2026</strong>, and <strong>WWW 2026</strong>.</li>
+<li><em>2026.02</em>: 🎉 Received the 2026 <a href="https://join.qq.com/scholarship.html"><strong>Tencent Project Up Scholarship</strong></a> (<strong>首届腾讯青云奖学金, 全国15人</strong>).</li>
+<li><em>2026.02</em>: 🚀 Released <a href="https://arxiv.org/abs/2607.00248"><strong>Seed2.0</strong></a> for real-world complexity (<strong>core contributor</strong>, leading MCP tool-use agents).</li>
+<li><em>2026.02</em>: 🚀 Released <a href="https://arxiv.org/pdf/2602.22897"><strong>OmniGAIA</strong></a> for native omni-modal AI agents.</li>
+<li><em>2025.12</em>: 🚀 Released <a href="https://arxiv.org/abs/2603.20633"><strong>Seed1.8</strong></a> towards generalized real-world agency (<strong>core contributor</strong>).</li>
+<li><em>2025.10</em>: 🚀 Released <a href="https://arxiv.org/abs/2510.14545"><strong>AEPO</strong></a>, entropy-balanced policy optimization for multi-turn LLM agents.</li>
+<li><em>2025.09</em>: 🌐 <a href="https://arxiv.org/abs/2504.21776"><strong>WebThinker</strong></a> accepted to <strong>NeurIPS 2025</strong> (<a href="https://github.com/RUC-NLPIR/WebThinker">GitHub</a>).</li>
+<li><em>2025.08</em>: 🔥 <a href="https://arxiv.org/pdf/2507.19849"><strong>ARPO</strong></a> featured as <a href="https://huggingface.co/papers/2507.19849"><strong>🤗 HF Weekly Paper #1</strong></a>.</li>
+<li><em>2025.08</em>: 🔍 <a href="https://arxiv.org/abs/2501.05366"><strong>Search-o1</strong></a> accepted to <strong>EMNLP 2025 (Oral)</strong>.</li>
+<li><em>2025.05</em>: 🎉 <strong>Four papers</strong> accepted to <strong>ACL 2025</strong>.</li>
+<li><em>2025.05</em>: 🚀 Released <a href="https://arxiv.org/abs/2505.16410"><strong>Tool-Star</strong></a>, an RL-trained multi-tool reasoner (<a href="https://github.com/dongguanting/Tool-Star">GitHub</a>).</li>
+<li><em>2025.02</em>: ⚡ <a href="https://github.com/RUC-NLPIR/FlashRAG"><strong>FlashRAG</strong></a> now supports multimodal retrievers and generators.</li>
+<li><em>2025.01</em>: 🎉 <a href="https://arxiv.org/pdf/2406.18676"><strong>DPA-RAG</strong></a> accepted to <strong>WWW 2025</strong>.</li>
+<li><em>2025.01</em>: 🎉 <strong>Two papers</strong> (including <a href="https://arxiv.org/pdf/2406.13542"><strong>AutoIF</strong></a>) accepted to <strong>ICLR 2025</strong>.</li>
 </ul>
 </div>
 
