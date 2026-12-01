@@ -31,6 +31,9 @@ My long-term goal is to develop **automated, scalable, and safe approaches that 
 <span class='anchor' id='news'></span>
 # 🔥 News
 <style>
+body, h1, h2, h3, h4, h5, h6, .masthead, .greedy-nav, .sidebar, .author__content, .author__urls-wrapper, .page__content {
+  font-family: Georgia, "Times New Roman", "Songti SC", "STSong", SimSun, serif;
+}
 .news-scroll { max-height: 280px; overflow-y: auto; border: 1px solid #e8e8e8; border-radius: 8px; padding: 0.55rem 0.9rem 0.55rem 0.5rem; background: #fafafa; }
 .news-scroll ul { margin: 0; padding-left: 1.25em; }
 .news-scroll li { margin: 0.55em 0; line-height: 1.55; }
@@ -222,6 +225,23 @@ My long-term goal is to develop **automated, scalable, and safe approaches that 
   </article>
 
   <article class="work-card">
+    <a class="work-figure" href="https://arxiv.org/abs/2603.20633" target="_blank" rel="noopener">
+      <img src="/images/research/seed-1-8.webp" alt="Seed 1.8 official model card cover" loading="lazy" />
+    </a>
+    <div class="work-body">
+      <div class="work-title-row"><span class="paper-title"><a href="https://arxiv.org/abs/2603.20633">Seed1.8 Model Card: Towards Generalized Real-World Agency</a></span> <img class="org-logo" src="/images/bytedance.png" style="width: 4.8em; height: 1.8em;" alt="ByteDance"></div>
+      <span class="paper-authors">ByteDance Seed Team (core contributors including <strong>Guanting Dong</strong>).</span>
+      <div class="work-badges">
+        <a href="https://seed.bytedance.com/en/seed1_8/" class="paper-link-badge homepage-badge"><i class="fas fa-home" aria-hidden="true"></i> Homepage</a>
+        <a href="https://github.com/ByteDance-Seed/Seed-1.8"><img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/ByteDance-Seed/Seed-1.8?style=flat-square&logo=github&logoColor=black&labelColor=white&color=white&label=Stars&cacheSeconds=10" style="border: 1px solid #ccc; border-radius: 4px;"></a>
+        <a href="https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16989682525265814097,8369568249005360430,4997138276937955516"><img alt="Google Scholar citations" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fdongguanting%2Fdongguanting.github.io%2Fmaster%2Fgs_data.json&query=%24.publications.%5B%27amozZDkAAAAJ%3AFPJr55Dyh1AC%27%5D.num_citations&label=Citations&color=white&logo=Google%20Scholar&style=flat-square&labelColor=white" style="border: 1px solid #ccc; border-radius: 4px;"></a>
+        <a href="https://mp.weixin.qq.com/s/4nCbi3eHUZXzagHQx8Auig" class="paper-link-badge blog-badge"><i class="fab fa-weixin" aria-hidden="true"></i> Wechat Blog</a>
+      </div>
+      <p class="work-summary">A unified agentic foundation model integrating native visual perception, reasoning, search, code execution, and GUI interaction for generalized real-world agency.</p>
+    </div>
+  </article>
+
+  <article class="work-card">
     <a class="work-figure" href="https://qwenlm.github.io/blog/qwq-32b-preview/" target="_blank" rel="noopener">
       <img src="/images/research/qwq.webp" alt="QwQ-32B-Preview reasoning benchmark results" loading="lazy" />
     </a>
@@ -256,41 +276,41 @@ My long-term goal is to develop **automated, scalable, and safe approaches that 
     </div>
   </article>
 
-</div>
+  <article class="work-card">
+    <a class="work-figure" href="https://arxiv.org/pdf/2407.10671" target="_blank" rel="noopener">
+      <img src="/images/research/qwen-2.webp" alt="Qwen2 Technical Report official cover" loading="lazy" />
+    </a>
+    <div class="work-body">
+      <div class="work-title-row"><span class="paper-title"><a href="https://arxiv.org/pdf/2407.10671">Qwen2 Technical Report</a></span> <img class="org-logo" src="/images/qwen_logo.webp" style="width: 1em;" alt="Qwen"></div>
+      <span class="paper-authors">Qwen Team (64 authors including <strong>Guanting Dong</strong>).</span>
+      <div class="work-badges">
+        <a href="https://qwenlm.github.io/blog/qwen2/" class="paper-link-badge homepage-badge"><i class="fas fa-home" aria-hidden="true"></i> Homepage</a>
+        <a href="https://github.com/QwenLM/Qwen2"><img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/QwenLM/Qwen2?style=flat-square&logo=github&logoColor=black&labelColor=white&color=white&label=Stars&cacheSeconds=10" style="border: 1px solid #ccc; border-radius: 4px;"></a>
+        <a href="https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6672924329882884012"><img alt="Google Scholar citations" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fdongguanting%2Fdongguanting.github.io%2Fmaster%2Fgs_data.json&query=%24.publications.%5B%27amozZDkAAAAJ%3ANMxIlDl6LWMC%27%5D.num_citations&label=Citations&color=white&logo=Google%20Scholar&style=flat-square&labelColor=white" style="border: 1px solid #ccc; border-radius: 4px;"></a>
+        <a href="https://huggingface.co/papers/2407.10671" class="hf-paper-badge"><img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" alt="">HF Daily Paper #1</a>
+        <a href="https://mp.weixin.qq.com/s/BOYnh-vvpK85Rmq9T9I3lQ" class="paper-link-badge blog-badge"><i class="fab fa-weixin" aria-hidden="true"></i> Wechat Blog</a>
+      </div>
+      <p class="work-summary">An open-weight suite of dense and MoE language models from 0.5B to 72B parameters with strong reasoning, coding, and 30-language multilingual capabilities.</p>
+    </div>
+  </article>
 
-<h3 class="subsection-heading">More Technical Reports</h3>
-<ul class="more-works-list">
-  <li>
-    <div class="work-title-row"><span class="paper-title"><a href="https://arxiv.org/abs/2603.20633">Seed1.8 Model Card: Towards Generalized Real-World Agency</a></span> <img class="org-logo" src="/images/bytedance.png" style="width: 4.8em; height: 1.8em;" alt="ByteDance"></div>
-    <span class="paper-authors">ByteDance Seed Team (core contributors including <strong>Guanting Dong</strong>).</span>
-    <div class="work-badges">
-      <a href="https://seed.bytedance.com/en/seed1_8/" class="paper-link-badge homepage-badge"><i class="fas fa-home" aria-hidden="true"></i> Homepage</a>
-      <a href="https://github.com/ByteDance-Seed/Seed-1.8"><img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/ByteDance-Seed/Seed-1.8?style=flat-square&logo=github&logoColor=black&labelColor=white&color=white&label=Stars&cacheSeconds=10" style="border: 1px solid #ccc; border-radius: 4px;"></a>
-      <a href="https://scholar.google.com/scholar?oi=bibs&hl=en&cites=16989682525265814097,8369568249005360430,4997138276937955516"><img alt="Google Scholar citations" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fdongguanting%2Fdongguanting.github.io%2Fmaster%2Fgs_data.json&query=%24.publications.%5B%27amozZDkAAAAJ%3AFPJr55Dyh1AC%27%5D.num_citations&label=Citations&color=white&logo=Google%20Scholar&style=flat-square&labelColor=white" style="border: 1px solid #ccc; border-radius: 4px;"></a>
-      <a href="https://mp.weixin.qq.com/s/4nCbi3eHUZXzagHQx8Auig" class="paper-link-badge blog-badge"><i class="fab fa-weixin" aria-hidden="true"></i> Wechat Blog</a>
+  <article class="work-card">
+    <a class="work-figure" href="https://arxiv.org/pdf/2308.01825.pdf" target="_blank" rel="noopener">
+      <img src="/images/research/gsm8k-screl.webp" alt="Scaling relationship on mathematical reasoning performance curves" loading="lazy" />
+    </a>
+    <div class="work-body">
+      <div class="work-title-row"><span class="paper-title"><a href="https://arxiv.org/pdf/2308.01825.pdf">Scaling Relationship on Learning Mathematical Reasoning with Large Language Models</a></span> <img class="org-logo" src="/images/qwen_logo.webp" style="width: 1em;" alt="Qwen"></div>
+      <span class="paper-authors">Zheng Yuan, Hongyi Yuan, Chengpeng Li, <strong>Guanting Dong</strong>, Keming Lu, Chuanqi Tan, Chang Zhou, Jingren Zhou.</span>
+      <div class="work-badges">
+        <a href="https://github.com/OFA-Sys/gsm8k-ScRel"><img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/OFA-Sys/gsm8k-ScRel?style=flat-square&logo=github&logoColor=black&labelColor=white&color=white&label=Stars&cacheSeconds=10" style="border: 1px solid #ccc; border-radius: 4px;"></a>
+        <a href="https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12498281829120693895"><img alt="Google Scholar citations" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fdongguanting%2Fdongguanting.github.io%2Fmaster%2Fgs_data.json&query=%24.publications.%5B%27amozZDkAAAAJ%3AhkOj_22Ku90C%27%5D.num_citations&label=Citations&color=white&logo=Google%20Scholar&style=flat-square&labelColor=white" style="border: 1px solid #ccc; border-radius: 4px;"></a>
+        <a href="https://huggingface.co/papers/2308.01825" class="hf-paper-badge"><img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" alt="">HF Daily Paper #3</a>
+      </div>
+      <p class="work-summary">Uncovers log-linear scaling laws between pre-training loss and supervised mathematical reasoning, introducing Rejection sampling Fine-Tuning (RFT) for data-efficient scaling.</p>
     </div>
-  </li>
-  <li>
-    <div class="work-title-row"><span class="paper-title"><a href="https://arxiv.org/pdf/2407.10671">Qwen2 Technical Report</a></span> <img class="org-logo" src="/images/qwen_logo.webp" style="width: 1em;" alt="Qwen"></div>
-    <span class="paper-authors">Qwen Team (64 authors including <strong>Guanting Dong</strong>).</span>
-    <div class="work-badges">
-      <a href="https://qwenlm.github.io/blog/qwen2/" class="paper-link-badge homepage-badge"><i class="fas fa-home" aria-hidden="true"></i> Homepage</a>
-      <a href="https://github.com/QwenLM/Qwen2"><img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/QwenLM/Qwen2?style=flat-square&logo=github&logoColor=black&labelColor=white&color=white&label=Stars&cacheSeconds=10" style="border: 1px solid #ccc; border-radius: 4px;"></a>
-      <a href="https://scholar.google.com/scholar?oi=bibs&hl=en&cites=6672924329882884012"><img alt="Google Scholar citations" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fdongguanting%2Fdongguanting.github.io%2Fmaster%2Fgs_data.json&query=%24.publications.%5B%27amozZDkAAAAJ%3ANMxIlDl6LWMC%27%5D.num_citations&label=Citations&color=white&logo=Google%20Scholar&style=flat-square&labelColor=white" style="border: 1px solid #ccc; border-radius: 4px;"></a>
-      <a href="https://huggingface.co/papers/2407.10671" class="hf-paper-badge"><img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" alt="">HF Daily Paper #1</a>
-      <a href="https://mp.weixin.qq.com/s/BOYnh-vvpK85Rmq9T9I3lQ" class="paper-link-badge blog-badge"><i class="fab fa-weixin" aria-hidden="true"></i> Wechat Blog</a>
-    </div>
-  </li>
-  <li>
-    <div class="work-title-row"><span class="paper-title"><a href="https://arxiv.org/pdf/2308.01825.pdf">Scaling Relationship on Learning Mathematical Reasoning with Large Language Models</a></span> <img class="org-logo" src="/images/qwen_logo.webp" style="width: 1em;" alt="Qwen"></div>
-    <span class="paper-authors">Zheng Yuan, Hongyi Yuan, Chengpeng Li, <strong>Guanting Dong</strong>, Chuanqi Tan, Chang Zhou.</span>
-    <div class="work-badges">
-      <a href="https://github.com/OFA-Sys/gsm8k-ScRel"><img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/OFA-Sys/gsm8k-ScRel?style=flat-square&logo=github&logoColor=black&labelColor=white&color=white&label=Stars&cacheSeconds=10" style="border: 1px solid #ccc; border-radius: 4px;"></a>
-      <a href="https://scholar.google.com/scholar?oi=bibs&hl=en&cites=12498281829120693895"><img alt="Google Scholar citations" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fdongguanting%2Fdongguanting.github.io%2Fmaster%2Fgs_data.json&query=%24.publications.%5B%27amozZDkAAAAJ%3AhkOj_22Ku90C%27%5D.num_citations&label=Citations&color=white&logo=Google%20Scholar&style=flat-square&labelColor=white" style="border: 1px solid #ccc; border-radius: 4px;"></a>
-      <a href="https://huggingface.co/papers/2308.01825" class="hf-paper-badge"><img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" alt="">HF Daily Paper #3</a>
-    </div>
-  </li>
-</ul>
+  </article>
+
+</div>
 
 
 <span class='anchor' id='selected-preprints'></span>
