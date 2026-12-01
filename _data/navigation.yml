@@ -1,4 +1,4 @@
-# main links links
+# main links
 main:
   - title: "About me"
     url: "/#about-me"
@@ -12,13 +12,10 @@ main:
   - title: "Experiences"
     url: "/#experiences"
 
-  - title: "Selected Preprints"
-    url: "/#selected-preprints"
-
   - title: "Technical Reports"
     url: "/#tech-report"
 
-  - title: "Selected Publications"
+  - title: "Publications"
     url: "/#publications"
 
   - title: "Honors & Awards"

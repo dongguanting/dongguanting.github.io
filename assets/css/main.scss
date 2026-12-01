@@ -228,4 +228,249 @@ h1:before, .anchor:before {
             height: 15px;
         }
     }
+
+    /* Featured two-column research & report cards (inspired by clean academic layouts) */
+    .work-list {
+        margin: 0.25rem 0 0.5rem;
+    }
+
+    .work-card {
+        display: grid;
+        grid-template-columns: 215px minmax(0, 1fr);
+        gap: 1.3rem;
+        align-items: center;
+        padding: 0.95rem 0;
+        border-bottom: 1px solid #ececec;
+
+        &:first-child {
+            padding-top: 0.35rem;
+        }
+
+        &:last-child {
+            border-bottom: none;
+        }
+    }
+
+    .work-figure {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        width: 100%;
+        min-height: 112px;
+        padding: 6px;
+        background: #fff;
+        border: 1px solid #e8e8e8;
+        border-radius: 6px;
+        overflow: hidden;
+        transition: border-color 0.15s ease;
+
+        img {
+            display: block;
+            width: 100%;
+            height: auto;
+            max-height: 136px;
+            object-fit: contain;
+            margin: 0;
+            border: 0;
+            box-shadow: none;
+        }
+
+        &:hover {
+            border-color: #b5c2d4;
+        }
+    }
+
+    .work-body {
+        min-width: 0;
+
+        .work-title-row {
+            line-height: 1.4;
+            margin: 0;
+
+            a {
+                color: #171717;
+                font-weight: 700;
+                text-decoration: none;
+
+                &:hover {
+                    color: #2563eb;
+                    text-decoration: underline;
+                }
+            }
+
+            img.org-logo {
+                vertical-align: middle;
+                margin-left: 4px;
+                border: 0;
+                box-shadow: none;
+            }
+        }
+
+        .paper-authors {
+            display: block;
+            margin-top: 0.2rem;
+            color: #4a4a4a;
+            line-height: 1.46;
+        }
+
+        .paper-venue {
+            display: block;
+            margin-top: 0.14rem;
+            line-height: 1.42;
+        }
+
+        .work-summary {
+            margin: 0.36rem 0 0;
+            font-size: 0.83rem !important;
+            line-height: 1.48;
+            color: #444;
+        }
+    }
+
+    .work-badges {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: center;
+        gap: 5px 6px;
+        margin-top: 0.32rem;
+
+        > a {
+            display: inline-flex;
+            align-items: center;
+            text-decoration: none;
+        }
+
+        > a > img {
+            width: auto;
+            height: 1.42rem;
+            vertical-align: middle;
+            margin: 0;
+        }
+
+        > .hf-paper-badge,
+        > .paper-link-badge {
+            min-height: 1.42rem;
+            padding: 0 7px;
+            font-size: 0.76rem;
+            line-height: 1.32rem;
+        }
+
+        > .hf-paper-badge img {
+            width: 14px;
+            height: 14px;
+        }
+    }
+
+    .subsection-heading {
+        font-size: 1.02rem;
+        font-weight: 700;
+        color: #222;
+        margin: 1.35rem 0 0.35rem;
+        padding-bottom: 0.28rem;
+        border-bottom: 1px solid #e5e5e5;
+    }
+
+    .more-works-list {
+        list-style: none;
+        padding-left: 0;
+        margin: 0;
+
+        > li {
+            padding: 0.55rem 0;
+            margin: 0;
+            border-bottom: 1px solid #f1f1f1;
+
+            &:last-child {
+                border-bottom: none;
+            }
+        }
+
+        .work-title-row {
+            line-height: 1.4;
+            margin: 0;
+
+            a {
+                color: #171717;
+                font-weight: 700;
+                text-decoration: none;
+
+                &:hover {
+                    color: #2563eb;
+                    text-decoration: underline;
+                }
+            }
+
+            img.org-logo {
+                vertical-align: middle;
+                margin-left: 4px;
+                border: 0;
+                box-shadow: none;
+            }
+        }
+
+        .paper-authors {
+            display: block;
+            margin-top: 0.14rem;
+            line-height: 1.44;
+        }
+
+        .paper-venue {
+            display: inline-block;
+            margin-top: 0.1rem;
+            line-height: 1.4;
+        }
+    }
+
+    .exp-compact-list {
+        list-style: none;
+        padding-left: 0;
+        margin: 0.25rem 0 0;
+
+        > li {
+            margin: 0 0 0.55rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 1px dashed #efefef;
+            line-height: 1.42;
+
+            &:last-child {
+                margin-bottom: 0;
+                padding-bottom: 0;
+                border-bottom: none;
+            }
+        }
+
+        .exp-header {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 0.35rem;
+            font-size: 0.92rem !important;
+        }
+
+        .exp-detail {
+            font-size: 0.84rem !important;
+            color: #4a4a4a;
+            margin-top: 0.12rem;
+            padding-left: 0.2rem;
+        }
+    }
+
+    @media (max-width: 960px) {
+        .work-card {
+            grid-template-columns: 180px minmax(0, 1fr);
+            gap: 1.05rem;
+        }
+    }
+
+    @media (max-width: 600px) {
+        .work-card {
+            grid-template-columns: 1fr;
+            gap: 0.7rem;
+        }
+
+        .work-figure {
+            max-width: 300px;
+            margin: 0 auto;
+        }
+    }
 }
