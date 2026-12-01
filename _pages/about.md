@@ -36,6 +36,40 @@ My long-term goal is to develop **automated, scalable, and safe approaches that 
 .news-scroll li { margin: 0.55em 0; line-height: 1.55; }
 .news-scroll li:first-child { margin-top: 0.25em; }
 .news-scroll li:last-child { margin-bottom: 0.25em; }
+
+/* Inline fallback & layout styles so browser/CDN cache on main.css never breaks featured cards */
+.page__content .work-list { margin: 0.25rem 0 0.5rem; }
+.page__content .work-card { display: grid; grid-template-columns: 215px minmax(0, 1fr); gap: 1.3rem; align-items: center; padding: 0.95rem 0; border-bottom: 1px solid #ececec; }
+.page__content .work-card:first-child { padding-top: 0.35rem; }
+.page__content .work-card:last-child { border-bottom: none; }
+.page__content .work-figure { display: flex; align-items: center; justify-content: center; width: 100%; max-width: 215px; min-height: 112px; padding: 6px; background: #fff; border: 1px solid #e8e8e8; border-radius: 6px; overflow: hidden; transition: border-color 0.15s ease; }
+.page__content .work-figure img { display: block; width: 100% !important; max-width: 203px !important; height: auto !important; max-height: 136px !important; object-fit: contain; margin: 0; border: 0; box-shadow: none; }
+.page__content .work-figure:hover { border-color: #b5c2d4; }
+.page__content .work-body { min-width: 0; }
+.page__content .work-body .work-title-row { line-height: 1.4; margin: 0; }
+.page__content .work-body .work-title-row a { color: #171717; font-weight: 700; text-decoration: none; }
+.page__content .work-body .work-title-row a:hover { color: #2563eb; text-decoration: underline; }
+.page__content .work-body .work-title-row img.org-logo { vertical-align: middle; margin-left: 4px; border: 0; box-shadow: none; }
+.page__content .work-body .paper-authors { display: block; margin-top: 0.2rem; color: #4a4a4a; line-height: 1.46; }
+.page__content .work-body .paper-venue { display: block; margin-top: 0.14rem; line-height: 1.42; }
+.page__content .work-body .work-summary { margin: 0.36rem 0 0; font-size: 0.83rem !important; line-height: 1.48; color: #444; }
+.page__content .work-badges { display: flex; flex-wrap: wrap; align-items: center; gap: 5px 6px; margin-top: 0.32rem; }
+.page__content .work-badges > a { display: inline-flex; align-items: center; text-decoration: none; }
+.page__content .work-badges > a > img { width: auto; height: 1.42rem; vertical-align: middle; margin: 0; }
+.page__content .work-badges > .hf-paper-badge, .page__content .work-badges > .paper-link-badge { min-height: 1.42rem; padding: 0 7px; font-size: 0.76rem; line-height: 1.32rem; }
+.page__content .work-badges > .hf-paper-badge img { width: 14px; height: 14px; }
+.page__content .subsection-heading { font-size: 1.02rem; font-weight: 700; color: #222; margin: 1.35rem 0 0.35rem; padding-bottom: 0.28rem; border-bottom: 1px solid #e5e5e5; }
+.page__content .more-works-list { list-style: none; padding-left: 0; margin: 0; }
+.page__content .more-works-list > li { padding: 0.55rem 0; margin: 0; border-bottom: 1px solid #f1f1f1; }
+.page__content .more-works-list > li:last-child { border-bottom: none; }
+.page__content .more-works-list .work-title-row { line-height: 1.4; margin: 0; }
+.page__content .more-works-list .work-title-row a { color: #171717; font-weight: 700; text-decoration: none; }
+.page__content .more-works-list .work-title-row a:hover { color: #2563eb; text-decoration: underline; }
+.page__content .more-works-list .work-title-row img.org-logo { vertical-align: middle; margin-left: 4px; border: 0; box-shadow: none; }
+.page__content .more-works-list .paper-authors { display: block; margin-top: 0.14rem; line-height: 1.44; }
+.page__content .more-works-list .paper-venue { display: inline-block; margin-top: 0.1rem; line-height: 1.4; }
+@media (max-width: 960px) { .page__content .work-card { grid-template-columns: 180px minmax(0, 1fr); gap: 1.05rem; } .page__content .work-figure { max-width: 180px; } }
+@media (max-width: 600px) { .page__content .work-card { grid-template-columns: 1fr; gap: 0.7rem; } .page__content .work-figure { max-width: 300px; margin: 0 auto; } .page__content .work-figure img { max-width: 288px !important; } }
 </style>
 <div class="news-scroll compact-section">
 <ul>
@@ -268,7 +302,7 @@ My long-term goal is to develop **automated, scalable, and safe approaches that 
 
   <article class="work-card">
     <a class="work-figure" href="https://arxiv.org/abs/2611.03178" target="_blank" rel="noopener">
-      <img src="/images/research/coworkos.webp" alt="CoworkOS architecture overview" loading="lazy" />
+      <img src="/images/research/coworkos.webp?v=2" alt="CoworkOS showcase overview" loading="lazy" />
     </a>
     <div class="work-body">
       <div class="work-title-row"><span class="paper-title"><a href="https://arxiv.org/abs/2611.03178">CoworkOS: Scaling Agent Coworkers for Real-world Automation</a></span></div>
@@ -340,7 +374,7 @@ My long-term goal is to develop **automated, scalable, and safe approaches that 
 
   <article class="work-card">
     <a class="work-figure" href="https://arxiv.org/pdf/2507.19849" target="_blank" rel="noopener">
-      <img src="/images/research/arpo.webp" alt="ARPO entropy-based adaptive rollout pipeline" loading="lazy" />
+      <img src="/images/research/arpo.webp?v=2" alt="ARPO token entropy exploration and benchmark overview" loading="lazy" />
     </a>
     <div class="work-body">
       <div class="work-title-row"><span class="paper-title"><a href="https://arxiv.org/pdf/2507.19849">Agentic Reinforced Policy Optimization</a></span></div>
