@@ -13,7 +13,7 @@ redirect_from:
 
 <div class="compact-section" markdown="1">
 
-I am currently a 3rd-year Ph.D. student at the [Gaoling School of Artificial Intelligence](https://ai.ruc.edu.cn/), [Renmin University of China](https://www.ruc.edu.cn/), fortunate to be co-advised by [Prof. Zhicheng Dou](http://playbigdata.ruc.edu.cn/dou/) and [Prof. Jirong Wen](https://scholar.google.com/citations?user=tbxCHJgAAAAJ&hl=zh-CN). I was also a Visiting Ph.D. Student at the [NExT++ Research Center](https://www.nextcenter.org/), [National University of Singapore](https://www.nus.edu.sg/), advised by [Prof. Tat-Seng Chua](https://scholar.google.com/citations?user=3kz6GDEAAAAJ&hl=en). I earned my M.Eng (2024) and B.Eng (2021) degrees in Information and Communication Engineering from [Beijing University of Posts and Telecommunications (BUPT)](https://www.bupt.edu.cn/), advised by [Prof. Weiran Xu](https://pris-nlp.github.io/en/author/weiran-xu/).
+I am currently a 3rd-year Ph.D. student at the [Gaoling School of Artificial Intelligence](https://ai.ruc.edu.cn/), [Renmin University of China](https://www.ruc.edu.cn/), fortunate to be co-advised by [Prof. Zhicheng Dou](http://playbigdata.ruc.edu.cn/dou/) and [Prof. Jirong Wen](https://scholar.google.com/citations?user=tbxCHJgAAAAJ&hl=zh-CN). I am also a Visiting Ph.D. Student at the [NExT++ Research Center](https://www.nextcenter.org/), [National University of Singapore](https://www.nus.edu.sg/), advised by [Prof. Tat-Seng Chua](https://scholar.google.com/citations?user=3kz6GDEAAAAJ&hl=en). I earned my M.Eng (2024) and B.Eng (2021) degrees in Information and Communication Engineering from [Beijing University of Posts and Telecommunications (BUPT)](https://www.bupt.edu.cn/), advised by [Prof. Weiran Xu](https://pris-nlp.github.io/en/author/weiran-xu/).
 
 I am currently a Lead for MCP at the Foundation LLM Team of [Shanghai AI Laboratory](https://www.shlab.org.cn/), focusing on MCP Tool Use, Working Agent and Harness Engineering. Previously, I held research intern positions at [ByteDance Seed](https://seed.bytedance.com/zh/) (Top Seed Program), the [Alibaba Qwen Team](https://github.com/QwenLM), the [Kuaishou Klear Team](https://github.com/Kwai-Klear), and Meituan NLP Center. I have published **50+ papers** in top-tier AI conferences and journals (**10+ first-author papers**), including NeurIPS, ICLR, ACL, WWW, EMNLP, NAACL, AAAI, and IP&M.
 
@@ -114,7 +114,7 @@ body, h1, h2, h3, h4, h5, h6, .masthead, .greedy-nav, .sidebar, .author__content
 - <span style="font-size: 0.92em;">**2024.09 - Present** | <img src="/images/ruc.webp" style="width: 1em;"> **Ph.D. in Artificial Intelligence**</span>  
   Gaoling School of Artificial Intelligence, Renmin University of China
 
-- <span style="font-size: 0.92em; color: #c00000;">**2025.10 - 2026.04** | <img src="/images/nus.webp" style="width: 1em;"> **Visiting Ph.D. Student, NExT++ Research Center**</span>  
+- <span style="font-size: 0.92em; color: #c00000;">**2026.10 - 2027.04** | <img src="/images/nus.webp" style="width: 1em;"> **Visiting Ph.D. Student, NExT++ Research Center**</span>  
   <span style="color: #c00000;">School of Computing, National University of Singapore<br>
   Advisor: [Prof. Tat-Seng Chua](https://scholar.google.com/citations?user=3kz6GDEAAAAJ&hl=en)</span>
 
