@@ -15,9 +15,6 @@ main:
   - title: "Technical Reports"
     url: "/#tech-report"
 
-  - title: "Preprints"
-    url: "/#selected-preprints"
-
   - title: "Publications"
     url: "/#publications"
 

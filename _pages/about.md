@@ -315,9 +315,12 @@ body, h1, h2, h3, h4, h5, h6, .masthead, .greedy-nav, .sidebar, .author__content
 
 
 <span class='anchor' id='selected-preprints'></span>
-<h1>📝 Selected Preprints</h1>
+<span class='anchor' id='publications'></span>
+# 📝 Selected Publications（[**Full List**](https://scholar.google.com/citations?user=amozZDkAAAAJ&hl=zh-CN)）
+\* for corresponding author, <sup>\#</sup> for equal contribution.
 
 <div class="work-list">
+
   <article class="work-card">
     <a class="work-figure" href="https://dongguanting.github.io/DAG/" target="_blank" rel="noopener">
       <img src="/images/research/dag.webp" alt="Examples of visual coding with Diffusion-Augmented Generation" loading="lazy" />
@@ -332,13 +335,6 @@ body, h1, h2, h3, h4, h5, h6, .masthead, .greedy-nav, .sidebar, .author__content
       <p class="work-summary">Diffusion-Augmented Generation (DAG) uses diffusion models to explore visual ideas and LLMs to turn them into editable, interactive code.</p>
     </div>
   </article>
-</div>
-
-<span class='anchor' id='publications'></span>
-# 📝 Selected Publications（[**Full List**](https://scholar.google.com/citations?user=amozZDkAAAAJ&hl=zh-CN)）
-\* for corresponding author, <sup>\#</sup> for equal contribution.
-
-<div class="work-list">
 
   <article class="work-card">
     <a class="work-figure" href="https://arxiv.org/abs/2611.03178" target="_blank" rel="noopener">
