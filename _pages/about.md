@@ -76,6 +76,7 @@ body, h1, h2, h3, h4, h5, h6, .masthead, .greedy-nav, .sidebar, .author__content
 </style>
 <div class="news-scroll compact-section">
 <ul>
+<li><em>2026.12</em>: 🎉 <strong>Three papers</strong> were accepted to <strong>ICLR 2027</strong>.</li>
 <li><em>2026.11</em>: 🎉 Received the 2026 <a href="https://scholarship.baidu.com/scholarship/home"><strong>Baidu Scholarship</strong></a> (<strong>百度奖学金, 全国10人</strong>).</li>
 <li><em>2026.11</em>: 🚀 Released <a href="https://arxiv.org/abs/2611.21072"><strong>Sage S2.1</strong></a> (书生S2.1), InternLM's 320B multimodal agentic model (<strong>core contributor</strong>, leading MCP &amp; working agents).</li>
 <li><em>2026.10</em>: 🚀 Released <a href="https://arxiv.org/abs/2611.03178"><strong>CoworkOS</strong></a>, a general-purpose harness for scaling real-world agent coworkers (<a href="https://coworkos-ai.github.io/">Project</a> / <a href="https://github.com/RUC-NLPIR/CoworkOS">GitHub</a>).</li>
@@ -314,6 +315,25 @@ body, h1, h2, h3, h4, h5, h6, .masthead, .greedy-nav, .sidebar, .author__content
 
 
 <span class='anchor' id='selected-preprints'></span>
+<h1>📝 Selected Preprints</h1>
+
+<div class="work-list">
+  <article class="work-card">
+    <a class="work-figure" href="https://dongguanting.github.io/DAG/" target="_blank" rel="noopener">
+      <img src="/images/research/dag.webp" alt="Examples of visual coding with Diffusion-Augmented Generation" loading="lazy" />
+    </a>
+    <div class="work-body">
+      <div class="work-title-row"><span class="paper-title"><a href="https://dongguanting.github.io/DAG/">Diffusion as Dreamer, LLM Generator as Realizer</a></span></div>
+      <span class="paper-authors"><strong>Guanting Dong</strong>, Leheng Sheng, Wei Zhou, Yuyang Hu.</span>
+      <span class="paper-venue" style="color: #555;"><em>Research Blog, 2026</em></span>
+      <div class="work-badges">
+        <a href="https://dongguanting.github.io/DAG/" class="paper-link-badge blog-badge"><i class="fas fa-book-open" aria-hidden="true"></i> Read Blog</a>
+      </div>
+      <p class="work-summary">Diffusion-Augmented Generation (DAG) uses diffusion models to explore visual ideas and LLMs to turn them into editable, interactive code.</p>
+    </div>
+  </article>
+</div>
+
 <span class='anchor' id='publications'></span>
 # 📝 Selected Publications（[**Full List**](https://scholar.google.com/citations?user=amozZDkAAAAJ&hl=zh-CN)）
 \* for corresponding author, <sup>\#</sup> for equal contribution.
@@ -354,6 +374,23 @@ body, h1, h2, h3, h4, h5, h6, .masthead, .greedy-nav, .sidebar, .author__content
         <a href="https://huggingface.co/collections/dongguanting/toolspace" class="hf-paper-badge"><img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" alt="">Models</a>
       </div>
       <p class="work-summary">A tool-centric environment synthesis framework that constructs cross-environment verifiable tasks to train long-horizon tool-use agents at scale.</p>
+    </div>
+  </article>
+
+  <article class="work-card" id="agent-reflex">
+    <a class="work-figure" href="https://arxiv.org/abs/2610.17953" target="_blank" rel="noopener">
+      <img src="/images/research/agent-reflex.webp" alt="Agent-Reflex training for reflection and recovery from tool failures" loading="lazy" />
+    </a>
+    <div class="work-body">
+      <div class="work-title-row"><span class="paper-title"><a href="https://arxiv.org/abs/2610.17953">Agent-Reflex: Teaching Language Agents to Act Reflectively</a></span></div>
+      <span class="paper-authors"><strong>Guanting Dong</strong>, Xinyu Yang, Jiajie Jin, Yuyang Hu, Xiaoshuai Song, Yifei Chen, Xiaoxi Li, Jiejun Tan, Yutao Zhu, Tat-Seng Chua, Ji-Rong Wen, Zhicheng Dou<sup>*</sup>.</span>
+      <span class="paper-venue" style="color: #c00000;"><strong>ICLR 2027 (CCF-A)</strong></span>
+      <div class="work-badges">
+        <a href="https://github.com/RUC-NLPIR/Agent-Reflex"><img alt="GitHub Repo stars" src="https://img.shields.io/github/stars/RUC-NLPIR/Agent-Reflex?style=flat-square&logo=github&logoColor=black&labelColor=white&color=white&label=Stars&cacheSeconds=10" style="border: 1px solid #ccc; border-radius: 4px;"></a>
+        <a href="https://scholar.google.com/scholar?q=2610.17953"><img alt="Google Scholar citations" src="https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fraw.githubusercontent.com%2Fdongguanting%2Fdongguanting.github.io%2Fmaster%2Fgs_data.json&query=%24.publications.%5B%27amozZDkAAAAJ%3AwMgC3FpKEyYC%27%5D.num_citations&label=Citations&color=white&logo=Google%20Scholar&style=flat-square&labelColor=white" style="border: 1px solid #ccc; border-radius: 4px;"></a>
+        <a href="https://huggingface.co/collections/dongguanting/agent-reflex" class="hf-paper-badge"><img src="https://huggingface.co/front/assets/huggingface_logo-noborder.svg" alt="">Models &amp; Data</a>
+      </div>
+      <p class="work-summary">Agent-Reflex trains language agents to recognize unreliable tool feedback, respond to user corrections, and recover from errors during a task.</p>
     </div>
   </article>
 
